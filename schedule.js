@@ -35,7 +35,7 @@ const SCHEDULE = [
 	{ week: 1,  date: "2026-09-13", note: "Season opener — first Sunday of the year!" },
 	{ week: 2,  date: "2026-09-20", note: "" },
 	{ week: 3,  date: "2026-09-27", note: "" },
-	{ week: 4,  date: "2026-10-04", note: "" },
+	{ week: 4,  date: "2026-10-04", cancelled: true, note: "Tailgating at the game instead! See you in a couple of weeks!" },
 	{ week: 5,  date: "2026-10-11", cancelled: true, note: "Headed to Vegas!" },
 	{ week: 6,  date: "2026-10-18", note: "" },
 	{ week: 7,  date: "2026-10-25", note: "" },
